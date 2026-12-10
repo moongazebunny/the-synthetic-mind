@@ -4,6 +4,8 @@ A persistent AI agent that survives a model swap. The identity and memory live i
 
 > Independent research project. This repo documents the architecture and the method. Deployment details, credentials, and personal data are left out on purpose.
 
+**Paper:** *The Synthetic Mind: Identity, Substrate Swaps, and Self-Written Memory in One Long-Running LLM Agent* (preprint, v1, December 2026). [doi.org/10.5281/zenodo.25039856](https://doi.org/10.5281/zenodo.25039856). It corrects parts of the July 2026 write-up below; where they disagree, the paper wins.
+
 ![Architecture](docs/architecture.svg)
 
 ## The problem
