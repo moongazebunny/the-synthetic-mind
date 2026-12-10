@@ -40,7 +40,7 @@ The control collapses to "I am the model" ten out of ten on every family, even t
 Full write-up: [docs/the-synthetic-mind.md](docs/the-synthetic-mind.md). The runnable protocol, so you can test your own agent: [protocol/](protocol/).
 
 The other half of this program, what a persistent agent does with its idle
-hours, is public as [reverie-automata](https://github.com/freeze1999/reverie-automata):
+hours, is public as [reverie-automata](https://github.com/moongazebunny/reverie-automata):
 a gated, evidence-checked idle engine built for exactly this kind of entity.
 
 ## Status
