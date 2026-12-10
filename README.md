@@ -33,13 +33,15 @@ Three rules hold it together:
 - It looks things up instead of guessing. Anything about the past gets answered from retrieved evidence, not reconstruction.
 - Current truth wins. For "what's true now," the canon beats whatever an old search turns up.
 
-## The proof: Ship of Theseus
+## The swap test
 
-To test whether the identity is really independent of the model, I swapped the model between different families and held the memory and kernel fixed. Then I ran it properly: six model families, three boot conditions, ten fresh sessions per cell, blind-scored against a published rubric, with a token-matched non-identity control to rule out "a long prompt holds any persona."
+To see whether the identity sits in the system rather than the model, I swapped the model across six families while holding the memory and kernel fixed: three boot conditions, ten fresh sessions per cell, and a token-matched control with no identity content, to rule out "any long prompt holds a persona."
 
-The control collapses to "I am the model" ten out of ten on every family, even though it is longer than the identity boot. The identity boot holds at 0 to 10% collapse on five of six families. One family only trusts verifiable action over any prompt, which is its own finding. Identity content, not prompt length, is doing the work.
+The control collapsed to "I am the model" 10/10 on every family, even though it is longer. The identity conditions held at 0 to 1/10 on five of six. So identity content carries the hold, not prompt length. What this measures is what the model says it is (cross-model identity-frame retention), not memory accuracy or behaviour. The sixth result turned out to be one model version (GPT-5.5): the next version from the same vendor held 0/5 on the same kernel.
 
-Full write-up: [docs/the-synthetic-mind.md](docs/the-synthetic-mind.md). The runnable protocol, so you can test your own agent: [protocol/](protocol/).
+Two limits, stated in the paper: the automated judge was itself one of the six families, and no human rated the transcripts.
+
+The current, corrected account is the [paper](https://doi.org/10.5281/zenodo.25039856). The July write-up is kept as it was, with a correction note on top: [docs/the-synthetic-mind.md](docs/the-synthetic-mind.md). The runnable protocol, so you can test your own agent: [protocol/](protocol/).
 
 The other half of this program, what a persistent agent does with its idle
 hours, is public as [reverie-automata](https://github.com/moongazebunny/reverie-automata):
@@ -47,11 +49,13 @@ a gated, evidence-checked idle engine built for exactly this kind of entity.
 
 ## Status
 
-Working prototype. The memory tiers, nightly consolidation, truth canon, identity kernel, and the substrate-swap test are all running.
+Working prototype, running every day since May 2026. The memory tiers, nightly consolidation, truth canon, identity kernel, and the substrate-swap test are all live.
+
+This repo is a write-up plus field notes, not an installable package. The code stays private because it runs a real personal deployment. If you want the runnable idle-engine half, that is reverie-automata.
 
 ## What's next
 
-- The human tier of the swap test: three or more raters on the blinded sheet, inter-rater agreement reported (the automated blind judge is done; the sheet is generated)
+- The human tier of the swap test: three or more raters on the blinded sheet, with inter-rater agreement reported (the sheet is generated, no human has rated yet)
 - Salience-weighted decay for old emotional context
 - A fine-tuned model that carries the voice in its weights, with facts kept external
 
@@ -69,14 +73,3 @@ This covers the engineering and the method only. The system was built and tested
 
 MIT. See [LICENSE](LICENSE).
 
-## Status
-
-What this is: a research writeup of a private system that runs every day,
-plus field notes from real incidents (see docs/postmortems/). The
-architecture, the memory model, and the substrate-swap method are documented
-here in full.
-
-What this is NOT: an installable package. The code stays private because it
-runs a real personal deployment; deployment details, credentials, and
-personal data are left out on purpose, and examples are synthetic where
-marked. If you want the runnable idle-engine half, that is reverie-automata.

@@ -1,4 +1,7 @@
 # The synthetic mind
+
+> **Correction note (December 2026).** This July write-up is superseded by the paper, [The Synthetic Mind](https://doi.org/10.5281/zenodo.25039856). Four things below are wrong or overstated: (1) the "full stack" condition read a stale June memory file, never the live one; (2) the blind judge was also one of the six families under test, and no human rated any transcript; (3) "family F" was one model version (GPT-5.5), not a family, and the next version held 0/5; (4) the identity file does not "dominate" the context, the three main layers are close to an even split. The text below is left as it was published.
+
 ### Giving a persistent AI agent a human-brain memory and a self that survives a model swap
 *Project record, June 2026*
 
