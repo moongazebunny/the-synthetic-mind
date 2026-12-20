@@ -69,6 +69,24 @@ Debugging write-ups from running this thing in the wild.
 
 This covers the engineering and the method only. The system was built and tested in a personal setting, and that personal layer isn't here. It also includes safety work: a crisis off-ramp and an operator stop-switch.
 
+## Cite
+
+```
+@misc{moongazebunny2026syntheticmind,
+  author    = {moongazebunny},
+  title     = {The Synthetic Mind: Identity, Substrate Swaps, and Self-Written
+               Memory in One Long-Running LLM Agent},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {v1},
+  doi       = {10.5281/zenodo.25039856},
+  url       = {https://doi.org/10.5281/zenodo.25039856}
+}
+```
+
+The runnable idle-engine half lives at
+[reverie-automata](https://github.com/moongazebunny/reverie-automata).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
